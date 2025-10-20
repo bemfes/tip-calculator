@@ -1,0 +1,60 @@
+
+
+.tipsItem {
+    border-radius: 5px;
+    background: #00474B;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    transition: all .2s;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc((100% - ((3 - 1) * 10px)) / 3);
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    height: 50px;
+}
+
+.tipsItem:hover {
+    background: #9FE8DF;
+    color:#00474B;
+    transition: all .2s;
+}
+.tipsItem_active {
+    background: #9FE8DF;
+    color:#00474B;
+}
+
+.tipsItemCustom {
+    border: none;
+    outline: none;
+    color:#00474B;
+    background: #F3F8FB;
+    border-radius: 5px;
+    font-size: 20px;
+    padding: 5px;
+    height: 42px;
+    width: calc((100% - ((3 - 1) * 10px)) / 3);
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    height: 50px;
+}
+
+.tipsItemCustom:focus {
+    outline: 4px solid #9FE8DF;
+}
+
+@media(max-width: 575px) {
+    .tipsItem {
+        width: calc((100% - ((2 - 1) * 10px)) / 2);
+        height: 60px;
+    }
+    .tipsItemCustom {
+        width: calc((100% - ((2 - 1) * 10px)) / 2);
+        height: 60px;
+    }
+}

@@ -1,0 +1,18 @@
+.btn {
+    margin-top: auto;
+    border: none;
+    background: #9FE8DF;
+    font-size: 25px;
+    padding: 20px;
+    border-radius: 5px;
+    color: #00474B;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    cursor: pointer;
+}
+
+button[disabled] {
+    opacity: 0.3;
+    cursor: default;
+}

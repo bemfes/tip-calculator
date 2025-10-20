@@ -1,0 +1,19 @@
+.tipsBox {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+.tipsText {
+    font-size: 25px;
+    color: #4f4f4f;
+    margin-bottom: 15px;
+}
+
+
+@media(max-width: 400px) {
+    .tipsText {
+        font-size: 20px;
+    }
+}

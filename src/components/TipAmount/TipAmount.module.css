@@ -1,0 +1,30 @@
+.tipAmountText {
+    font-size: 25px;
+    color: white;
+}
+.tipAmountSpan {
+    font-size: 15px;
+    color: #639BA0;
+}
+
+.tipAmountNumber {
+    font-size: 40px;
+    color: #26C1AD;
+    font-weight: 700;
+}
+
+.tipAmountBox {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+@media(max-width: 400px) {
+    .tipAmountText {
+        font-size: 20px;
+    }
+    .tipAmountNumber {
+        font-size: 30px;
+    }
+}

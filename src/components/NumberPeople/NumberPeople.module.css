@@ -1,0 +1,46 @@
+.peopleText {
+    font-size: 25px;
+    color: #4f4f4f;
+    margin-bottom: 15px;
+}
+
+.peopleInput {
+    border-radius: 10px;
+    background: #F3F8FB;
+    font-size: 20px;
+    padding: 15px;
+    width: 100%;
+    height: 50px;
+    border: none;
+    text-align: right;
+    outline: none;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.peopleInput:focus {
+    outline: 4px solid #9FE8DF;
+}
+
+.peopleInputBox {
+    position: relative;
+}
+
+.peopleInputBox::before {
+    content: '';
+    background: url('../../assets/icon-person.svg') center/cover no-repeat;
+    width: 13px;
+    height: 16px;
+    display: block;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 15px;
+}
+
+@media(max-width: 400px) {
+    .peopleText {
+        font-size: 20px;
+    }
+}
